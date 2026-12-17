@@ -1,0 +1,36 @@
+{
+  "slug": "appux-lab",
+  "type": "demo-case",
+  "repo": "https://github.com/s1lmn/appux-lab",
+  "links": {
+    "demo": "https://s1lmn.github.io/appux-lab/",
+    "journey": "https://s1lmn.github.io/appux-lab/#journey",
+    "exampleFinding": "https://s1lmn.github.io/appux-lab/#audit-UX-04",
+    "clientReport": "https://s1lmn.github.io/appux-lab/evidence/appux-audit.pdf"
+  },
+  "assets": {
+    "cover": {
+      "src": "https://s1lmn.github.io/appux-lab/evidence/appux-desktop.png",
+      "altRu": "Исходный и исправленный экран записи в мастерскую",
+      "altEn": "Repair booking app: original and revised screens"
+    },
+    "mobile": {
+      "src": "https://s1lmn.github.io/appux-lab/evidence/appux-mobile.png",
+      "altRu": "Исправленная версия приложения на экране шириной 375 пикселей",
+      "altEn": "Revised app at a 375-pixel viewport"
+    }
+  },
+  "stack": ["HTML", "CSS", "JavaScript", "Playwright", "axe-core"],
+  "ru": {
+    "title": "AppUX Lab — аудит приложения",
+    "description": "Сравнение двух работающих версий приложения для записи в мастерскую. Три сценария, семь приоритизированных замечаний и клиентский отчёт со скриншотами.",
+    "evidence": "На заданном маршруте перенос визита требует 4 действий вместо 5. Проверено 5 тестами модели и 9 браузерными тестами.",
+    "disclaimer": "Вымышленная мастерская. Экспертный кейс, не коммерческое внедрение и не измерение роста конверсии."
+  },
+  "en": {
+    "title": "AppUX Lab — Application UX Audit",
+    "description": "Two working versions of a repair booking app, three user journeys, seven prioritized findings and a sample client report with screenshots.",
+    "evidence": "The scripted reschedule path uses four actions instead of five. Verified with five model tests and nine browser tests.",
+    "disclaimer": "Fictional repair shop. Expert review, not a customer deployment or a conversion study."
+  }
+}

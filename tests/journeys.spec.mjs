@@ -84,6 +84,10 @@ test("recover after conflict using keyboard, alert focus and unavailable slot", 
   await expect(after(page).getByRole("status")).toContainText("14:00");
   await expect(after(page)).toContainText("Действий 5");
   await expect(after(page)).toContainText("Сценарий пройден");
+  await before(page).getByRole("button",{name:"1400",exact:true}).click();
+  await before(page).getByRole("button",{name:"Применить"}).click();
+  await expect(before(page)).toContainText("Действий 5");
+  await expect(before(page)).toContainText("Сценарий пройден");
 });
 test("journey map links to an open finding, filter and try actions work", async ({page}) => {
   await page.goto("/");
@@ -93,12 +97,18 @@ test("journey map links to an open finding, filter and try actions work", async 
   await shot(page.locator(".lab"),"journey-map");
   await page.getByRole("link",{name:/UX-07/}).click();
   await expect(page.locator("#UX-07")).toHaveJSProperty("open",true);
-  const screenshot = await page.request.get("/evidence/move-comparison.png");
-  const pdf = await page.request.get("/evidence/appux-audit.pdf");
   if (process.env.APPUX_VERIFY_EVIDENCE) {
-    expect(screenshot.ok()).toBeTruthy();
+    const evidence = await page.locator(".findings details a.finding-link").evaluateAll(links => links.map(link => link.href));
+    for (const url of new Set(evidence)) {
+      const screenshot = await page.request.get(url);
+      expect(screenshot.ok(), url).toBeTruthy();
+      expect(screenshot.headers()["content-type"], url).toBe("image/png");
+      expect((await screenshot.body()).subarray(0,8)).toEqual(Buffer.from([137,80,78,71,13,10,26,10]));
+    }
+    const pdf = await page.request.get("/evidence/appux-audit.pdf");
     expect(pdf.ok()).toBeTruthy();
     expect(pdf.headers()["content-type"]).toBe("application/pdf");
+    expect((await pdf.body()).subarray(0,5).toString()).toBe("%PDF-");
   }
   await page.getByRole("button",{name:/^Высокий/}).click();
   await expect(page.locator(".findings details")).toHaveCount(3);

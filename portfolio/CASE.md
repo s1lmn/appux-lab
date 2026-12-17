@@ -26,3 +26,19 @@
 - [Mobile PNG](../docs/evidence/appux-mobile.png)
 - [Map and recommendation trace PNG](../docs/evidence/journey-map.png)
 - [Client audit PDF](../docs/evidence/appux-audit.pdf)
+
+## Готовые ссылки для сайта
+
+| Кнопка или изображение | Публичный адрес |
+| --- | --- |
+| Открыть демо | https://s1lmn.github.io/appux-lab/ |
+| Посмотреть карту сценариев | https://s1lmn.github.io/appux-lab/#journey |
+| Проверить пример замечания | https://s1lmn.github.io/appux-lab/#audit-UX-04 |
+| Скачать пример аудита в PDF | https://s1lmn.github.io/appux-lab/evidence/appux-audit.pdf |
+| Исходный код | https://github.com/s1lmn/appux-lab |
+| Обложка (PNG) | https://s1lmn.github.io/appux-lab/evidence/appux-desktop.png |
+| Мобильный экран (PNG) | https://s1lmn.github.io/appux-lab/evidence/appux-mobile.png |
+
+Предлагаемый порядок: первым открывается демо. Под обложкой — ссылка на конкретное замечание, затем PDF и код. Для обложки alt: «Исходный и исправленный экран записи в мастерскую». Для мобильного скриншота alt: «Исправленная версия приложения на экране шириной 375 пикселей». 
+
+**Короткое описание услуги для Kwork:** Проверю, где пользователи теряют нужное действие или не понимают результат. Пройду до трёх согласованных сценариев на мобильном и десктопном экранах, подготовлю карту шагов и PDF со скриншотами, приоритетами и критериями исправления. Пользовательские интервью и внедрение правок — отдельные задачи. 

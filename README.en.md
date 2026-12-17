@@ -4,7 +4,7 @@
 
 A fictional repair shop, **Mayak**, has a working booking flow but presents actions and errors as system operations. This interactive case study demonstrates an expert review and a repaired interface instead of relying on static mockups.
 
-[Interactive demo (in Russian)](https://s1lmn.github.io/appux-lab/) · [Sample client audit PDF (RU)](docs/evidence/appux-audit.pdf) · [Evidence and method (RU)](report/AUDIT.md) · [Portfolio copy](portfolio/CASE.md)
+[Interactive demo (in Russian)](https://s1lmn.github.io/appux-lab/) · [Sample client audit PDF (RU)](docs/evidence/appux-audit.pdf) · [Evidence and method (RU)](report/AUDIT.md) · [Portfolio copy](portfolio/CASE.md) · [JSON](portfolio/case-card.json)
 
 | Journey | Before | After |
 | --- | --- | --- |

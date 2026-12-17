@@ -4,7 +4,7 @@
 
 **«Маяк»** — вымышленная мастерская. В исходной версии приложение выполняет запись, но скрывает нужные действия в техническом меню, непонятно подтверждает визит и не объясняет отказ. В AppUX Lab можно пройти тот же сценарий после правок и открыть замечания аудитора с доказательствами и критериями проверки.
 
-**[Интерактивное демо](https://s1lmn.github.io/appux-lab/)** · [PDF-отчёт](docs/evidence/appux-audit.pdf) · [Методика и ограничения](report/AUDIT.md) · [Карточка для eloshkarev.ru](portfolio/CASE.md)
+**[Интерактивное демо](https://s1lmn.github.io/appux-lab/)** · [PDF-отчёт](docs/evidence/appux-audit.pdf) · [Методика и ограничения](report/AUDIT.md) · [Карточка для eloshkarev.ru](portfolio/CASE.md) · [JSON](portfolio/case-card.json)
 
 ![Сравнение версий приложения на настольном экране](docs/evidence/appux-desktop.png)
 
